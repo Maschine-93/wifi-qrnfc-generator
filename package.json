@@ -1,0 +1,32 @@
+{
+  "name": "wifi-qrnfc-generator",
+  "version": "1.0.0",
+  "description": "Wi-Fi QRNFC Generator – parametrischer WLAN-QR-/NFC-Magnet-Generator (3MF/STL), läuft komplett im Browser",
+  "scripts": {
+    "build": "node build.mjs && node artifact.mjs"
+  },
+  "keywords": [
+    "wifi",
+    "qr",
+    "3d-printing",
+    "nfc",
+    "magnet"
+  ],
+  "author": "maschine-93",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/bebas-neue": "^5.3.0",
+    "@fontsource/caveat": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/oswald": "^5.3.0",
+    "@fontsource/pacifico": "^5.3.0",
+    "@fontsource/playfair-display": "^5.3.0",
+    "@fontsource/roboto-mono": "^5.3.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.3",
+    "opentype.js": "^2.0.0",
+    "qrcode-generator": "^2.0.4",
+    "three": "^0.187.0"
+  }
+}
